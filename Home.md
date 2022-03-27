@@ -81,6 +81,7 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 
 
 1.9. Glosario.
+
 • Juego tipo Arcade: Se caracterizan por su jugabilidad simple, repetitiva y de acción rápida. Es un calificativo para englobar juegos típicos de máquinas recreativas.
 • Marketing online: Todas aquellas acciones y estrategias publicitarias o comerciales que se ejecutan en los medios y canales de internet para captar atención de los cibernautas.
 • Servidor privado: Sistema privado de alojamiento de información el cual responde a los requerimientos de las páginas web configuradas.
