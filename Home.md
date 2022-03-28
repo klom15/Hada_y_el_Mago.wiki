@@ -90,7 +90,7 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 
 
 
-2. Diagrama de Casos de Uso.
+2. DIAGRAMA DE CASOS DE USO.
 
 2.1. Juego Descargado en el equipo del usuario:
 
@@ -125,6 +125,59 @@ Casos de uso:
 * Visitar Página Web: Pagina de la empresa que cuenta con los juegos disponibles.
 * Jugar: Iniciar el juego y desarrollo de la primera parte de la historia.
 
+
+3. HISTORIAS DE USUARIOS
+
+3.1.
+Nombre: Ejecutar juego.
+Descripción: Como jugador puedo ejecutar el juego que descargue de la página web e instale previamente para disfrutar de la historia del Hada y el Mago y mantenerme entretenido durante algunas horas.
+Comprobación (Criterios de aceptación): Dado que ya descargué el juego en mi equipo cuando lo instale o si lo instale anteriormente entonces podre ejecutarlo.
+Conversación (Detalles): Se debe contar con características de hardware y software mínimas para la ejecución del juego.
+
+3.2.	
+Nombre: Configurar Partida.
+Descripción: Como jugador puedo configurar una nueva partida para iniciar el juego.
+Comprobación: Dado que ya ejecuté el juego y cuando acabé el intro de la historia entonces podre configurar una nueva partida.
+Conversación: 
+* El jugador tendrá la opción de ver un intro de la historia para contextualizarse sobre el objetivo del juego.
+* La configuración será sobre la dificultad del juego, esta puede ser fácil, normal o difícil.
+
+3.3.
+Nombre: Cargar Partida.
+Descripción: Como jugador puedo cargar una partida que había iniciado anteriormente para continuar con el juego y el desarrollo de la historia.
+Comprobación: Dado que ya ejecuté el juego y cuando acabé el intro de la historia entonces podre cargar una partida guardada.
+Conversación: 
+* El jugador tendrá la opción de ver un intro de la historia para contextualizarse sobre el objetivo del juego.
+* La partida se cargará con el avance alcanzado en partidas anteriores.
+
+3.4.	
+Nombre: Jugar al Hada y el Mago.
+Descripción: Como jugador puedo disfrutar de la historia realizando movimientos y atrapando artículos en una ambientación mágica para alcanzar puntos que me lleven al objetivo final del juego que es rescatar el Hada.
+Comprobación (Criterios de aceptación): Dado que ya configuré la partida cuando selección la dificultad o cargue una anterior entonces podre disfrutar de las características y aventuras del Hada y el Mago.
+Conversación (Detalles):
+* Se mantendrán los estándares establecidos en la ley 1554 de 2012.
+* Se mantendrán los estándares establecidos por ESRB.
+* Se usarán las teclas básicas para las acciones del personaje; flecha arriba, flecha abajo, flecha a la derecha, flecha a la izquierda, tecla z, x, a, s.
+
+3.5.	
+Nombre: Guardar Partida.
+Descripción: Como jugador puedo guardar los avances alcanzados en mi partida para luego continuar con él en otro momento.
+Comprobación (Criterios de aceptación): Dado que ya estoy jugando una partida cuando no pueda continuar con el entonces guardare la partida para continuar en otro momento.
+Conversación (Detalles): Se guardará la partida para luego continuar en el mismo punto.
+
+3.6.	
+Nombre: Actualizar Juego.
+Descripción: Como jugador puedo actualizar el juego con nuevos obstáculos o artículos para buscar nuevos retos y aumentar el puntaje.
+Comprobación (Criterios de aceptación): 
+* Dado que ya ejecuté el juego y cuando acabe el intro de la historia entonces podre actualizar el juego.
+Conversación (Detalles):
+* Las actualizaciones estarán disponibles a medida que el videojuego lo requiera.
+* Las actualizaciones debe de solicitarlas el jugador ya que no se harán automáticamente.
+
+
+4. CREACIÓN DE PROYECTO EN JIRA.
+
+![image](https://user-images.githubusercontent.com/61854549/160336135-327b2af6-d5ec-46e7-b78e-189178d3c849.png)
 
 
 
