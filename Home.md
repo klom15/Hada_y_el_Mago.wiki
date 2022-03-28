@@ -50,6 +50,7 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 1.5. Limites.
 
 • El sistema no lanzará el juego completo ya que la historia tendrá distintas partes.
+• El demo solo alcanzara el primer nivel del juego.
 • El sistema no se actualizará automáticamente.
 • El sistema tendrá documentación básica, pero será la empresa la que se encargue de realizar los tutoriales y ayudas que se subirán en la web.
 
@@ -65,9 +66,9 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 
 ![image](https://user-images.githubusercontent.com/61854549/160298792-5cd1dfbf-48e4-483b-8363-29c19c71312e.png)
 
-![image](https://user-images.githubusercontent.com/61854549/160298833-fd83a3ef-f2ed-4a41-825b-4685fcab2041.png)
+![image](https://user-images.githubusercontent.com/61854549/160317944-be0fee7c-c8c8-4288-9453-af56b6dac0f4.png)
 
-![image](https://user-images.githubusercontent.com/61854549/160298860-4469e64b-4062-4a7d-9430-e9a1cadfe7fe.png)
+![image](https://user-images.githubusercontent.com/61854549/160298833-fd83a3ef-f2ed-4a41-825b-4685fcab2041.png)
 
 ![image](https://user-images.githubusercontent.com/61854549/160298889-dc40d699-af55-491c-a285-fa268e259652.png)
 
@@ -86,3 +87,47 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 • Marketing online: Todas aquellas acciones y estrategias publicitarias o comerciales que se ejecutan en los medios y canales de internet para captar atención de los cibernautas.
 • Servidor privado: Sistema privado de alojamiento de información el cual responde a los requerimientos de las páginas web configuradas.
 • Ley 1554 de 2012: Por la cual se dictan normas sobre la operación y funcionamiento de establecimientos que prestan servicio de videojuegos y se dictan otras disposiciones.
+
+
+
+2. Diagrama de Casos de Uso.
+
+2.1. Juego Descargado en el equipo del usuario:
+
+![image](https://user-images.githubusercontent.com/61854549/160318010-0af9c7f2-15c8-403f-af5f-6a80c6a2193a.png)
+
+Actores:
+• Servidor Privado: Servidor de la empresa que contiene los complementos y actualizaciones necesarias para el desempeño correcto del sistema.
+• Usuario: Jugador que previamente descargo e instalo el juego en su computadora.
+
+Casos de uso:
+• Actualizar Juego: actualizaciones disponibles para que el usuario las instale, mejora el desempeño y seguridad del juego.
+• Cargar Complementos: Envía complementos necesarios para el funcionamiento del juego.
+• Cargar Partida: Cargar avance realizado en sesiones anteriores.
+• Configuración Básica: Opciones disponibles para la jugabilidad del sistema.
+• Dificultad: Nivel de dificultad del juego, puede seleccionar entre fácil, medio o difícil.
+• Ejecutar Juego: Juego descargado e instalado en el pc del usuario.
+• Guardar Partida: Guardar avance realizado durante la sesión del juego.
+• Jugar: Empezar el juego y desarrollo de la historia.
+
+2.2. Demo del juego desde la página web.
+
+![image](https://user-images.githubusercontent.com/61854549/160318133-315ab711-330d-4c1c-9fba-43102c983db2.png)
+
+Actores:
+• Servidor Privado: Servidor de la empresa que contiene los complementos y actualizaciones necesarias para el desempeño correcto del sistema.
+• Usuario: Jugador que previamente descargo e instalo el juego en su computadora.
+• Hosting: Proveedor del servicio de hosting donde se almacena la página web.
+
+Casos de uso:
+• Ejecutar Juego: El usuario visitante de la página web podrá jugar un DEMO del juego.
+• Cargar Complementos: Envía complementos necesarios para el funcionamiento del juego.
+• Visitar Página Web: Pagina de la empresa que cuenta con los juegos disponibles.
+• Jugar: Iniciar el juego y desarrollo de la primera parte de la historia.
+
+
+
+
+
+
+
