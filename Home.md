@@ -21,10 +21,10 @@ Juego de calidad que se adapte a las especificaciones requeridas y que proyecte 
 
 Beneficios:
 
-• Mejora la experiencia del usuario en la web al brindar la opción de probar el juego sin descargarlo.
-• Una opción nueva para los usuarios registrados que pueden estar agotados de los mismos juegos.
-• Incrementa las visitas de los usuarios registrados a la página web.
-• Incremento en la monetización por anuncios publicitarios al jugar en el demo de la web.
+* Mejora la experiencia del usuario en la web al brindar la opción de probar el juego sin descargarlo.
+* Una opción nueva para los usuarios registrados que pueden estar agotados de los mismos juegos.
+* Incrementa las visitas de los usuarios registrados a la página web.
+* Incremento en la monetización por anuncios publicitarios al jugar en el demo de la web.
 
 A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 
@@ -33,33 +33,33 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 
 1.3. Objetivos.
 
-• Incrementar un 10% los registros de usuarios nuevos en la página web.
-• Incrementar un 25% las descargas de juegos en la página web.
-• Mejorar un 5% la encuesta sobre experiencia de usuario al momento de interactuar con la página web.
-• Desarrollar los primeros tres niveles que contarían la primera parte de la historia que desea mostrar la compañía.
+* Incrementar un 10% los registros de usuarios nuevos en la página web.
+* Incrementar un 25% las descargas de juegos en la página web.
+* Mejorar un 5% la encuesta sobre experiencia de usuario al momento de interactuar con la página web.
+* Desarrollar los primeros tres niveles que contarían la primera parte de la historia que desea mostrar la compañía.
 
 
 1.4. Características.
 
-• Los usuarios deben de estar registrados en la página para poder disfrutar de los distintos juegos que se encuentran disponibles en la página.
-• Los usuarios podrán jugar un demo del juego del Hada y el Mago durante la visita en la página sin necesidad de descargar instaladores. 
-• Los usuarios pueden leer información sobre tutoriales y ayudas incluyendo el juego del Hada y el Mago.
-• Los usuarios podrán descargar el juego del Hada y el Mago completamente gratis.
+* Los usuarios deben de estar registrados en la página para poder disfrutar de los distintos juegos que se encuentran disponibles en la página.
+* Los usuarios podrán jugar un demo del juego del Hada y el Mago durante la visita en la página sin necesidad de descargar instaladores. 
+* Los usuarios pueden leer información sobre tutoriales y ayudas incluyendo el juego del Hada y el Mago.
+* Los usuarios podrán descargar el juego del Hada y el Mago completamente gratis.
 
 
 1.5. Limites.
 
-• El sistema no lanzará el juego completo ya que la historia tendrá distintas partes.
-• El demo solo alcanzara el primer nivel del juego.
-• El sistema no se actualizará automáticamente.
-• El sistema tendrá documentación básica, pero será la empresa la que se encargue de realizar los tutoriales y ayudas que se subirán en la web.
+* El sistema no lanzará el juego completo ya que la historia tendrá distintas partes.
+* El demo solo alcanzara el primer nivel del juego.
+* El sistema no se actualizará automáticamente.
+* El sistema tendrá documentación básica, pero será la empresa la que se encargue de realizar los tutoriales y ayudas que se subirán en la web.
 
 
 1.6. Restricciones:
 
-• El juego no debe de tener contenido xenofóbico, pornográfico, que incurra en altos niveles de violencia o que afecte negativamente las emociones de algún usuario.
-• Las características mínimas para ejecutar el juego se especificarán al momento de la descarga, si no se cuenta con estas la descarga no se completará.
-• El servidor privado aún no cuenta con grandes características por tal razón el intercambio de información con los usuarios será limitado.
+* El juego no debe de tener contenido xenofóbico, pornográfico, que incurra en altos niveles de violencia o que afecte negativamente las emociones de algún usuario.
+* Las características mínimas para ejecutar el juego se especificarán al momento de la descarga, si no se cuenta con estas la descarga no se completará.
+* El servidor privado aún no cuenta con grandes características por tal razón el intercambio de información con los usuarios será limitado.
 
 
 1.7. Interesados.
@@ -75,18 +75,18 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 
 1.8. Reglas del negocio.
 
-• De acuerdo a la ley 1554 de 2012 sobre la clasificación de videojuegos el proyecto estará catalogado de abierta circulación en el subgrupo de juegos con situaciones de naturaleza fantástica que incluye personajes humanos y no humanos distinguibles a la vida real.
-• Se tendrán en cuenta algunas categorías establecidas por Entertainment Software Rating Board, sistema de clasificación norteamericano el cual da garantía de que el contenido no infringe la ley y puede estar disponible para edades entre 12 y 20 años.
-• El desarrollo del juego se debe adaptar a la historia entregada por la empresa y no debe modificarse.
-• Se tendrán encuentros sincrónicos con las áreas relacionadas para identificar los detalles mínimos y necesarios que lleven al buen desarrollo del juego y de la historia, también se compartirán avances y se solucionaran las dudas que surjan.
+* De acuerdo a la ley 1554 de 2012 sobre la clasificación de videojuegos el proyecto estará catalogado de abierta circulación en el subgrupo de juegos con situaciones de naturaleza fantástica que incluye personajes humanos y no humanos distinguibles a la vida real.
+* Se tendrán en cuenta algunas categorías establecidas por Entertainment Software Rating Board, sistema de clasificación norteamericano el cual da garantía de que el contenido no infringe la ley y puede estar disponible para edades entre 12 y 20 años.
+* El desarrollo del juego se debe adaptar a la historia entregada por la empresa y no debe modificarse.
+* Se tendrán encuentros sincrónicos con las áreas relacionadas para identificar los detalles mínimos y necesarios que lleven al buen desarrollo del juego y de la historia, también se compartirán avances y se solucionaran las dudas que surjan.
 
 
 1.9. Glosario.
 
-• Juego tipo Arcade: Se caracterizan por su jugabilidad simple, repetitiva y de acción rápida. Es un calificativo para englobar juegos típicos de máquinas recreativas.
-• Marketing online: Todas aquellas acciones y estrategias publicitarias o comerciales que se ejecutan en los medios y canales de internet para captar atención de los cibernautas.
-• Servidor privado: Sistema privado de alojamiento de información el cual responde a los requerimientos de las páginas web configuradas.
-• Ley 1554 de 2012: Por la cual se dictan normas sobre la operación y funcionamiento de establecimientos que prestan servicio de videojuegos y se dictan otras disposiciones.
+* Juego tipo Arcade: Se caracterizan por su jugabilidad simple, repetitiva y de acción rápida. Es un calificativo para englobar juegos típicos de máquinas recreativas.
+* Marketing online: Todas aquellas acciones y estrategias publicitarias o comerciales que se ejecutan en los medios y canales de internet para captar atención de los cibernautas.
+* Servidor privado: Sistema privado de alojamiento de información el cual responde a los requerimientos de las páginas web configuradas.
+* Ley 1554 de 2012: Por la cual se dictan normas sobre la operación y funcionamiento de establecimientos que prestan servicio de videojuegos y se dictan otras disposiciones.
 
 
 
@@ -97,33 +97,33 @@ A continuación, se muestra un diagrama de actividades con el sistema propuesto:
 ![image](https://user-images.githubusercontent.com/61854549/160318010-0af9c7f2-15c8-403f-af5f-6a80c6a2193a.png)
 
 Actores:
-• Servidor Privado: Servidor de la empresa que contiene los complementos y actualizaciones necesarias para el desempeño correcto del sistema.
-• Usuario: Jugador que previamente descargo e instalo el juego en su computadora.
+* Servidor Privado: Servidor de la empresa que contiene los complementos y actualizaciones necesarias para el desempeño correcto del sistema.
+* Usuario: Jugador que previamente descargo e instalo el juego en su computadora.
 
 Casos de uso:
-• Actualizar Juego: actualizaciones disponibles para que el usuario las instale, mejora el desempeño y seguridad del juego.
-• Cargar Complementos: Envía complementos necesarios para el funcionamiento del juego.
-• Cargar Partida: Cargar avance realizado en sesiones anteriores.
-• Configuración Básica: Opciones disponibles para la jugabilidad del sistema.
-• Dificultad: Nivel de dificultad del juego, puede seleccionar entre fácil, medio o difícil.
-• Ejecutar Juego: Juego descargado e instalado en el pc del usuario.
-• Guardar Partida: Guardar avance realizado durante la sesión del juego.
-• Jugar: Empezar el juego y desarrollo de la historia.
+* Actualizar Juego: actualizaciones disponibles para que el usuario las instale, mejora el desempeño y seguridad del juego.
+* Cargar Complementos: Envía complementos necesarios para el funcionamiento del juego.
+* Cargar Partida: Cargar avance realizado en sesiones anteriores.
+* Configuración Básica: Opciones disponibles para la jugabilidad del sistema.
+* Dificultad: Nivel de dificultad del juego, puede seleccionar entre fácil, medio o difícil.
+* Ejecutar Juego: Juego descargado e instalado en el pc del usuario.
+* Guardar Partida: Guardar avance realizado durante la sesión del juego.
+* Jugar: Empezar el juego y desarrollo de la historia.
 
 2.2. Demo del juego desde la página web.
 
 ![image](https://user-images.githubusercontent.com/61854549/160318133-315ab711-330d-4c1c-9fba-43102c983db2.png)
 
 Actores:
-• Servidor Privado: Servidor de la empresa que contiene los complementos y actualizaciones necesarias para el desempeño correcto del sistema.
-• Usuario: Jugador que previamente descargo e instalo el juego en su computadora.
-• Hosting: Proveedor del servicio de hosting donde se almacena la página web.
+* Servidor Privado: Servidor de la empresa que contiene los complementos y actualizaciones necesarias para el desempeño correcto del sistema.
+* Usuario: Jugador que previamente descargo e instalo el juego en su computadora.
+* Hosting: Proveedor del servicio de hosting donde se almacena la página web.
 
 Casos de uso:
-• Ejecutar Juego: El usuario visitante de la página web podrá jugar un DEMO del juego.
-• Cargar Complementos: Envía complementos necesarios para el funcionamiento del juego.
-• Visitar Página Web: Pagina de la empresa que cuenta con los juegos disponibles.
-• Jugar: Iniciar el juego y desarrollo de la primera parte de la historia.
+* Ejecutar Juego: El usuario visitante de la página web podrá jugar un DEMO del juego.
+* Cargar Complementos: Envía complementos necesarios para el funcionamiento del juego.
+* Visitar Página Web: Pagina de la empresa que cuenta con los juegos disponibles.
+* Jugar: Iniciar el juego y desarrollo de la primera parte de la historia.
 
 
 
