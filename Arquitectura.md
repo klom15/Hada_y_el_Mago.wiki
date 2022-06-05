@@ -24,41 +24,41 @@ Teniendo en cuenta el tipo de sistema que se implementara y los atributos de cal
 
 3. MODELO 4 + 1.
 
-• Vista Lógica.
+3.1. Vista Lógica.
 
-Diagrama de Clases:
+* Diagrama de Clases:
 
 ![DiagClases](https://user-images.githubusercontent.com/61854549/172065956-1c5ae751-3e7a-4620-8e2a-2ab92e67860c.png)
 
-Diagrama de Secuencia:
+* Diagrama de Secuencia:
 
 ![DiagSecu](https://user-images.githubusercontent.com/61854549/172065984-ea88f5bb-dba2-4972-b534-ceaf47014ae7.png)
 
 
-• Vista de Desarrollo.
+3.2. Vista de Desarrollo.
 
-Diagrama de Componentes y Paquetes:
+* Diagrama de Componentes y Paquetes:
 
 ![DiagramComp drawio](https://user-images.githubusercontent.com/61854549/172066008-6ea801c7-3efa-43fb-9087-aee1b8f0169a.png)
 
 
-• Vista de Procesos.
+3.3. Vista de Procesos.
 
-Diagrama de Actividades:
+* Diagrama de Actividades:
 
 ![DiagramaAct drawio](https://user-images.githubusercontent.com/61854549/172066042-72674c54-e15a-4013-9d42-dd45bbd7ef08.png)
 
 
-• Vista de Despliegue.
+3.4. Vista de Despliegue.
 
-Diagrama de Despliegue:
+* Diagrama de Despliegue:
 
 ![DiagDespliegue drawio](https://user-images.githubusercontent.com/61854549/172066065-08c2629e-0639-4b27-b540-d9ceddcdb0e7.png)
 
 
-• Vista de Escenarios.
+3.5. Vista de Escenarios.
 
-Diagrama de Casos de Uso:
+* Diagrama de Casos de Uso:
 
 ![image](https://user-images.githubusercontent.com/61854549/172066078-877848a7-4095-43d7-8b7f-0921743d5dd8.png)
 
