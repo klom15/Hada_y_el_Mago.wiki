@@ -138,12 +138,12 @@ Se identifica para este caso de uso los siguientes objetos control:
 
 2.1. Diagrama de Clases:
 
-![mermaid-diagram-20220601015530](https://user-images.githubusercontent.com/61854549/171579403-8b3450fe-6b80-4d3c-9ac5-1a11b7aaef0c.png)
+![DiagClases](https://user-images.githubusercontent.com/61854549/172060957-2b444e66-978f-4e2c-831f-5184b3c38d24.png)
 
 
 2.2. Diagrama de Secuencia:
 
-![mermaid-diagram-20220602021802](https://user-images.githubusercontent.com/61854549/171579608-cc756684-8c05-470f-b429-68457db5e239.png)
+![DiagSecu](https://user-images.githubusercontent.com/61854549/172060961-d1702648-0d8b-4a00-a141-64856b5a3086.png)
 
 
 2.3. Modelo Entidad Relación:
